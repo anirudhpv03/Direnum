@@ -1,4 +1,4 @@
-# 🚀 DirEnum
+# DirEnum
 ### Professional Directory & File Enumeration Tool
 
 <p align="center">
